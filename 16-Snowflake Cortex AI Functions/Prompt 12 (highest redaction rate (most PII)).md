@@ -30,7 +30,7 @@ The query groups `AVELTO_RENTALS.SILVER.SUPPORT_TICKETS_ENRICHED` by `ai_categor
 
 **Highest PII**
 
-- **Refund Request carries the most PII:** 75 redacted items, 1.5 per ticket, and it is the only category with names, emails and phones. This comes from the 17 "charged twice, please refund" tickets, each of which has all three types (17 × 3 = 51). The other 24 refund tickets have one email each (24), giving 75 in total. The source data files those 17 tickets as Billing Question (see Prompt 3).
+- **Refund Request carries the most PII:** 75 redacted items, 1.5 per ticket, and it is the only category with names, emails and phones. This comes from the 17 "charged twice, please refund" tickets, each of which has all three types (17 × 3 = 51). The other 24 refund tickets have one email each (24), giving 75 in total. The source data files those 17 tickets as Billing Question (see Prompt 03).
 - **Account Access, Billing Question and Booking Change are redacted 100% of the time.** Every ticket in these categories contains exactly one item: an email or name for account and booking issues, a phone number for billing questions.
 - **General Feedback contains no PII at all.**
 - **Vehicle Issue, Roadside Assistance and Damage Claim are redacted about 40–53% of the time,** with one phone or email per redacted ticket.

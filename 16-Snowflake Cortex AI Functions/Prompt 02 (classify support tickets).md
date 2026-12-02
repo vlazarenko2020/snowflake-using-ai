@@ -1,6 +1,6 @@
 
 ```text
-Prompt 1 (classify support tickets)
+Prompt 02 (classify support tickets)
 -----------------------------------
 Write SQL using AI_CLASSIFY to assign each row in support_tickets a category,
 based on the ticket_body column. Use this category list: Billing Question,
@@ -136,7 +136,7 @@ This SQL version was compile-checked but not run: running it would call `AI_CLAS
 
 
 
-Add the output and all commands/SQLs to "16-Snowflake Cortex AI Functions/Prompt 2 (classify support tickets).md" file.
+Add the output and all commands/SQLs to "16-Snowflake Cortex AI Functions/Prompt 02 (classify support tickets).md" file.
 
 
 

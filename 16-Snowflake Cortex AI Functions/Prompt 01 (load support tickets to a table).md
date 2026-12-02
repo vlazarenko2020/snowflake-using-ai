@@ -1,6 +1,6 @@
 
 ```text
-Prompt 1 (load support tickets to a table)
+Prompt 01 (load support tickets to a table)
 -----------------------------------
 I see that we haven't processed support_tickets.csv.
 If support_tickets doesn't exist in silver layer, load it to the bronze and the silver layers as we have done with other tables.
@@ -213,7 +213,7 @@ cmp bronze/source_files/support_tickets.csv Source_Data/Bronze/Unstructured/supp
 
 The statements from steps 3, 4 and 7 were saved as `bronze/BRONZE_SUPPORT_TICKETS.sql` and `silver/STG_SUPPORT_TICKETS.sql`.
 
-Add the output and all commands/SQLs to "16-Snowflake Cortex AI Functions/Prompt 1 (load support tickets to a table).md" file.
+Add the output and all commands/SQLs to "16-Snowflake Cortex AI Functions/Prompt 01 (load support tickets to a table).md" file.
 
 
 

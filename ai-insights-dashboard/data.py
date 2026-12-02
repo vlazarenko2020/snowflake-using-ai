@@ -21,7 +21,7 @@ FROM AVELTO_RENTALS.SILVER.REVIEWS_ENRICHED r
 LEFT JOIN AVELTO_RENTALS.SILVER.STG_BRANCHES b ON b.branch_id = r.branch_id
 """
 
-# Same mapping as Prompt 4: AI_SENTIMENT returns a label, not a number.
+# Same mapping as Prompt 04: AI_SENTIMENT returns a label, not a number.
 SENTIMENT_SCORE = {"positive": 1, "neutral": 0, "mixed": 0, "negative": -1}
 
 

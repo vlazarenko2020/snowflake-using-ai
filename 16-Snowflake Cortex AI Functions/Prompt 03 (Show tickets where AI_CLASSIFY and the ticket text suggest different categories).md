@@ -1,5 +1,5 @@
 ```text
-Prompt 3 (Show tickets where AI_CLASSIFY and the ticket text suggest different categories)
+Prompt 03 (Show tickets where AI_CLASSIFY and the ticket text suggest different categories)
 -----------------------------------------------------------------------------------------
 Show tickets where AI_CLASSIFY and the ticket text suggest different categories
 ```

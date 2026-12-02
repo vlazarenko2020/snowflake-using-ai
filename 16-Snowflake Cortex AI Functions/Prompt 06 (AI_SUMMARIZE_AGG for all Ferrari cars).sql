@@ -1,4 +1,4 @@
--- Prompt 6: Use AI_SUMMARIZE_AGG to summarize all customer tickets related to Ferrari cars.
+-- Prompt 06: Use AI_SUMMARIZE_AGG to summarize all customer tickets related to Ferrari cars.
 -- "Related to Ferrari" = the ticket's reservation is for a car whose model is a Ferrari.
 -- Only 5 of the 15 tickets name the car in ticket_body, so a text match (ILIKE '%ferrari%') would miss 10.
 -- Result (2026-12-02): one row, Ferrari 488, 15 tickets. Uses Cortex credits on each run.

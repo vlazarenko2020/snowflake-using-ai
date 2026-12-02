@@ -1,5 +1,5 @@
 ```text
-Prompt 9 (non-english support tickets)
+Prompt 09 (non-english support tickets)
 --------------------------------------
 Do we have any non-english support tickets ?
 ```
@@ -17,7 +17,7 @@ Unlike reviews, support tickets have no `language` column, so the ticket text it
 | Contain common German / French / Spanish words (der, nicht, je, pour, el, muy …) | 0 |
 | Contain no common English words (the, and, my, was …) | 0 |
 
-Every ticket contains ordinary English words, and none has foreign characters or words. That is why the earlier AI_CLASSIFY (Prompts 2–3) and AI_SUMMARIZE_AGG (Prompts 5–6) runs on tickets needed no translation step. If tickets in other languages arrive later, the same pattern used for reviews in Prompt 8 would apply: a separate incremental dynamic table with `AI_TRANSLATE`.
+Every ticket contains ordinary English words, and none has foreign characters or words. That is why the earlier AI_CLASSIFY (Prompts 02–03) and AI_SUMMARIZE_AGG (Prompts 05–06) runs on tickets needed no translation step. If tickets in other languages arrive later, the same pattern used for reviews in Prompt 08 would apply: a separate incremental dynamic table with `AI_TRANSLATE`.
 
 ## SQL used
 

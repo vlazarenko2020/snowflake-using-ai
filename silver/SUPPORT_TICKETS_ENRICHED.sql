@@ -1,6 +1,6 @@
 -- Silver: SUPPORT_TICKETS_ENRICHED - support tickets with an AI category and a redacted ticket body.
 -- Columns from STG_SUPPORT_TICKETS as-is, except ticket_body, which is replaced by ticket_body_redacted.
---   ai_category:          AI_CLASSIFY over the original ticket_body (before redaction), 8 labels from Prompt 2.
+--   ai_category:          AI_CLASSIFY over the original ticket_body (before redaction), 8 labels from Prompt 02.
 --                         The source category column is kept for comparison (17 tickets differ: Billing Question vs Refund Request).
 --   ticket_body_redacted: AI_REDACT of names, emails and phone numbers -> [NAME], [EMAIL], [PHONE_NUMBER].
 --   body_contains_email / body_contains_phone still describe the ORIGINAL text.

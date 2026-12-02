@@ -1,5 +1,5 @@
 ```text
-Prompt 8 (AI_TRANSLATE and save the result to separate table)
+Prompt 08 (AI_TRANSLATE and save the result to separate table)
 -------------------------------------------------------------
 Add the translated column to the silver layer.
 Do we need to add this in the dynamic table definition as well?
@@ -31,7 +31,7 @@ Do we need to add this in the dynamic table definition as well?
 - `silver/STG_REVIEW_TRANSLATIONS.sql` (new). Create this first.
 - `silver/STG_REVIEWS.sql` (updated), which depends on the translations table.
 
-The translations have the quality issues listed in Prompt 7, such as misspelled branch names. Use `branch_id`, not branch names taken from `review_text_en`.
+The translations have the quality issues listed in Prompt 07, such as misspelled branch names. Use `branch_id`, not branch names taken from `review_text_en`.
 
 ## SQL used
 

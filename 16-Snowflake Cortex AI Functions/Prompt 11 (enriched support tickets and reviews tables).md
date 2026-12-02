@@ -29,8 +29,8 @@ Scripts: `silver/SUPPORT_TICKETS_ENRICHED.sql`, `silver/REVIEWS_ENRICHED.sql`.
 - **Plain tables (`CREATE TABLE ... AS SELECT`), not dynamic tables.** Each AI function runs once: 300 AI_CLASSIFY + 300 AI_REDACT + 1,400 AI_SENTIMENT calls. Both source tables refresh in FULL mode, so a dynamic table built on them would re-run the AI on every row whenever anything changed. The trade-off is that these tables do **not** update when new tickets or reviews arrive. Rerunning the scripts rebuilds them and runs the AI on all rows again.
 - **Tickets: AI_CLASSIFY runs on the original text,** before redaction, so placeholders can't affect the category. The source `category` column is kept for comparison.
 - **Tickets: the raw `ticket_body` is dropped;** `ticket_body_redacted` takes its place. The flags `body_contains_email` and `body_contains_phone` are kept and still describe the original text.
-- **Reviews: the translation is reused.** `STG_REVIEWS.review_text_en` already holds AI_TRANSLATE output for non-English reviews and a copy of the original for English ones (Prompt 8), so nothing was translated a second time.
-- **Reviews: AI_SENTIMENT runs on the original `review_text`.** It handles German, French and Spanish; Prompt 4 showed it reading them correctly.
+- **Reviews: the translation is reused.** `STG_REVIEWS.review_text_en` already holds AI_TRANSLATE output for non-English reviews and a copy of the original for English ones (Prompt 08), so nothing was translated a second time.
+- **Reviews: AI_SENTIMENT runs on the original `review_text`.** It handles German, French and Spanish; Prompt 04 showed it reading them correctly.
 
 ### SUPPORT_TICKETS_ENRICHED
 
@@ -39,7 +39,7 @@ Scripts: `silver/SUPPORT_TICKETS_ENRICHED.sql`, `silver/REVIEWS_ENRICHED.sql`.
 | column | source |
 |---|---|
 | ticket_id, customer_id, reservation_id, category, channel, status, created_date | STG_SUPPORT_TICKETS, as-is |
-| **ai_category** | AI_CLASSIFY of the original ticket_body (8 labels from Prompt 2) |
+| **ai_category** | AI_CLASSIFY of the original ticket_body (8 labels from Prompt 02) |
 | **ticket_body_redacted** | AI_REDACT of names, emails and phone numbers (replaces ticket_body) |
 | is_known_customer, is_known_reservation, reservation_matches_customer, body_contains_email, body_contains_phone | STG_SUPPORT_TICKETS, as-is |
 
@@ -56,7 +56,7 @@ Scripts: `silver/SUPPORT_TICKETS_ENRICHED.sql`, `silver/REVIEWS_ENRICHED.sql`.
 | Billing Question | 32 | 0 |
 | Booking Change | 27 | 0 |
 
-The 17 differences are the same "charged twice, please refund" tickets as in Prompt 3: the source says Billing Question, AI_CLASSIFY says Refund Request.
+The 17 differences are the same "charged twice, please refund" tickets as in Prompt 03: the source says Billing Question, AI_CLASSIFY says Refund Request.
 
 **Redaction check**
 

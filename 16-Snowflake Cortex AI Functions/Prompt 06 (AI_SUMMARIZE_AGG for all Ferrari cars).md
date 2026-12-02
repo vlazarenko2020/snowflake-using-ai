@@ -1,5 +1,5 @@
 ```text
-Prompt 6 (AI_SUMMARIZE_AGG for all Ferrari cars)
+Prompt 06 (AI_SUMMARIZE_AGG for all Ferrari cars)
 ------------------------------------------------
 Use AI_SUMMARIZE_AGG to summarize all customer tickets related to Ferrari cars.
 ```
@@ -8,7 +8,7 @@ Use AI_SUMMARIZE_AGG to summarize all customer tickets related to Ferrari cars.
 
 "Related to Ferrari" was taken to mean: the ticket's reservation is for a car whose model is a Ferrari. Only 5 of the 15 matching tickets name the car in `ticket_body`, so a text search alone would miss 10. None of the 15 mentions a different model. The only Ferrari in the fleet is the Ferrari 488.
 
-The query is saved as `Prompt 6 (AI_SUMMARIZE_AGG for all Ferrari cars).sql`.
+The query is saved as `Prompt 06 (AI_SUMMARIZE_AGG for all Ferrari cars).sql`.
 
 | model | tickets | summary |
 |---|---|---|

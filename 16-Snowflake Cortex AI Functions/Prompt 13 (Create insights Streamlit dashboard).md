@@ -25,7 +25,7 @@ A two-page Streamlit in Snowflake dashboard was created in the workspace folder 
 - **Filters:** channel, status, AI category, created-date range.
 - **Charts:** tickets by AI category; redaction rate by category.
 - **PII by category table:** names, emails, phones, PII per ticket (the Prompt 12 logic).
-- **AI vs source category:** summary plus the mismatched tickets (Prompt 3).
+- **AI vs source category:** summary plus the mismatched tickets (Prompt 03).
 - **Ticket browser:** text search over the redacted ticket text.
 
 **Reviews page**
@@ -33,7 +33,7 @@ A two-page Streamlit in Snowflake dashboard was created in the workspace folder 
 - **KPIs:** reviews, average rating, % positive, % non-English.
 - **Filters:** language, branch, star rating, sentiment, review-date range.
 - **Charts:** sentiment breakdown, and sentiment share by star rating.
-- **Disagreements:** reviews where sentiment and stars conflict (Prompt 4 score), with an adjustable threshold and original + English text.
+- **Disagreements:** reviews where sentiment and stars conflict (Prompt 04 score), with an adjustable threshold and original + English text.
 - **Sentiment by branch:** % positive and % negative per branch.
 - **Translated reviews:** original vs English text, with a note that branch names in translations can be wrong.
 
@@ -247,7 +247,7 @@ FROM AVELTO_RENTALS.SILVER.REVIEWS_ENRICHED r
 LEFT JOIN AVELTO_RENTALS.SILVER.STG_BRANCHES b ON b.branch_id = r.branch_id
 """
 
-# Same mapping as Prompt 4: AI_SENTIMENT returns a label, not a number.
+# Same mapping as Prompt 04: AI_SENTIMENT returns a label, not a number.
 SENTIMENT_SCORE = {"positive": 1, "neutral": 0, "mixed": 0, "negative": -1}
 
 

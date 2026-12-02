@@ -1,9 +1,9 @@
 ```text
-Prompt 7 (AI_TRANSLATE)
+Prompt 07 (AI_TRANSLATE)
 -----------------------
 Write SQL using AI_TRANSLATE to translate review_text into English for every
 row in reviews where language is not 'en'. Return review_id, language,
-review_text, and the translated text. Create a new file "Prompt 7 (AI_TRANSLATE).md"
+review_text, and the translated text. Create a new file "Prompt 07 (AI_TRANSLATE).md"
 and save the prompt, the output and SQLs there.
 ```
 

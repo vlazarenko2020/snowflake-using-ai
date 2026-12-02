@@ -31,7 +31,7 @@ The `['NAME', 'EMAIL', 'PHONE_NUMBER']` list limits redaction to those three typ
 
 Snowflake describes AI_REDACT as best-effort, so check the output before relying on it for compliance.
 
-This query processed only 8 tickets. Running it on all 300 uses AI credits on every run. For a redacted column in silver, a separate incremental dynamic table (the pattern from Prompt 8) would redact each ticket only once.
+This query processed only 8 tickets. Running it on all 300 uses AI credits on every run. For a redacted column in silver, a separate incremental dynamic table (the pattern from Prompt 08) would redact each ticket only once.
 
 ## Commands and SQL used
 
